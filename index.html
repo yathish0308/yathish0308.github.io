@@ -1,43 +1,282 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yatheswar Reddy | Cybersecurity Portfolio</title>
+
     <style>
-        body {
-            font-family: Arial;
-            max-width: 700px;
-            margin: 40px auto;
-            padding: 0 16px;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
         }
-        h1 {
-            color: #1f3a5f;
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #080d1a;
+            color: #ffffff;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #101a30;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 6vw, 55px);
+            color: #38bdf8;
+            line-height: 1.2;
+            margin: 15px 0;
+            overflow-wrap: anywhere;
+        }
+
+        .hero h3 {
+            font-size: 23px;
+            color: #cbd5e1;
+        }
+
+        .hero p {
+            color: #94a3b8;
+            max-width: 650px;
+            margin: 15px 0 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #0369a1;
+        }
+
+        .section-title {
+            color: #38bdf8;
+            font-size: 32px;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background: #111c32;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #263750;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill {
+            background: #132b47;
+            color: #7dd3fc;
+            padding: 12px 22px;
+            border-radius: 8px;
+            border: 1px solid #075985;
+        }
+
+        .contact a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #101a30;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+            }
+
+            section {
+                padding: 55px 7%;
+            }
         }
     </style>
 </head>
+
 <body>
 
-    <h1>My Portfolio</h1>
-    <p>Student</p>
+    <header>
+        <h2>YR Portfolio</h2>
 
-    <h2>About Me</h2>
-    <p>I am learning Python, Git and GitHub.</p>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-    <h2>Skills</h2>
-    <ul>
-        <li>Python</li>
-        <li>Git and GitHub</li>
-        <li>Linux</li>
-    </ul>
+    <section class="hero" id="home">
+        <h3>Hello, Welcome to My Portfolio!</h3>
 
-    <h2>Projects</h2>
-    <ul>
-        <li>My First Project</li>
-    </ul>
+        <h1>
+            BAYAPUREDDYLAKSHMIREDDYGARI
+            YATHESWARREDDY
+        </h1>
 
-    <h2>Contact</h2>
-    <p>your-email@example.com</p>
+        <p>
+            BTech Cybersecurity Student | Aspiring
+            Cybersecurity Professional | Technology Enthusiast
+        </p>
+
+        <a href="#about" class="btn">Explore My Portfolio</a>
+    </section>
+
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="card">
+            <p>
+                Hello! I am Yatheswar Reddy, a BTech
+                Cybersecurity student at Anil Neerukonda
+                Institute of Technology and Sciences.
+
+                I am interested in technology, programming
+                and cybersecurity. I enjoy learning new
+                technical skills and developing projects
+                that improve my knowledge.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Education</h3>
+
+            <p><strong>Course:</strong> BTech CyberSecurity</p>
+
+            <p>
+                <strong>College:</strong>
+                ANIL NEERUKONDA INSTITUTE OF
+                TECHNOLOGY AND SCIENCES
+            </p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills">
+            <div class="skill">Python</div>
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">Git</div>
+            <div class="skill">GitHub</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="card">
+            <h3>Cybergame</h3>
+
+            <p>
+                Cybergame is my project. It represents
+                my practical interest in technology and
+                cybersecurity.
+            </p>
+
+            <p>
+                More project details and demonstrations
+                can be added here.
+            </p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="card">
+            <h3>Let's Connect!</h3>
+
+            <p>
+                Email:
+                <a href="mailto:blyatheswarreddy@gmail.com">
+                    blyatheswarreddy@gmail.com
+                </a>
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>
+            © 2026 Yatheswar Reddy.
+            All Rights Reserved.
+        </p>
+
+        <p>Cybersecurity Student | Developer</p>
+    </footer>
 
 </body>
 </html>
