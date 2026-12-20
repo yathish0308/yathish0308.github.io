@@ -1,0 +1,11 @@
+l = 'Yatheswar Reddy'
+print(l)
+print(l.upper())
+print(l.title())
+print(l.swapcase())
+print(l[0:7])
+print(l[-4])
+print(l[::-1])
+print(l.find('i'))
+print(list(l))
+print(f'Hello MR {l}')
